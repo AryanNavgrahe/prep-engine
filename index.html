@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepEngine — JEC Sem 1 Study Hub</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>PrepEngine</span>
+      </div>
+      <nav class="nav-group">
+        <div class="nav-label">Sem 1 Subjects</div>
+        <div id="sidebar-subjects" class="nav-list"></div>
+      </nav>
+      <div class="nav-group">
+        <div class="nav-label">Lab &amp; Prep</div>
+        <button type="button" class="nav-btn" id="lab-notes-btn">BT26 Language Lab &amp; Labs</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div>
+          <h1 id="active-subject-title">Welcome to Your Study Hub</h1>
+          <p id="active-subject-meta" class="muted"></p>
+        </div>
+        <button type="button" id="theme-toggle" class="btn-outline">Toggle Light / Dark</button>
+      </header>
+
+      <section id="subject-cards" class="subject-grid"></section>
+
+      <section class="pyq-section">
+        <div class="section-head">
+          <h2>PYQ &amp; Practice List</h2>
+          <span id="visible-count" class="muted"></span>
+        </div>
+        <div class="filter-bar">
+          <div class="filter-row">
+            <span class="filter-title">Module</span>
+            <div id="unit-pills" class="pills"></div>
+          </div>
+          <div class="filter-row">
+            <span class="filter-title">Year</span>
+            <div id="year-pills" class="pills"></div>
+          </div>
+        </div>
+        <div id="question-list" class="question-list"></div>
+      </section>
+    </main>
+
+    <aside class="utility-panel">
+      <div class="card">
+        <div class="card-title">Study Timer</div>
+        <div id="timer-display" class="timer-readout">00:00:00</div>
+        <div class="timer-actions">
+          <button type="button" id="timer-start" class="btn-orange">Start</button>
+          <button type="button" id="timer-pause" class="btn-outline">Pause</button>
+          <button type="button" id="timer-reset" class="btn-outline">Reset</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Your Progress Tracker</div>
+        <div class="progress-row">
+          <span id="progress-subject-label">Mathematics-I</span>
+          <span id="progress-count">0 / 0 Solved</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

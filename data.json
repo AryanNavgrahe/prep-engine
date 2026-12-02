@@ -1,0 +1,142 @@
+{
+  "subjects": [
+    {
+      "code": "BT12",
+      "name": "Mathematics-I",
+      "credits": 4,
+      "endSemMarks": 70,
+      "midSemMarks": 20,
+      "modules": [
+        "Module 1: Calculus-I",
+        "Module 2: Calculus-II",
+        "Module 3: Sequences, Series & Laplace",
+        "Module 4: Matrices",
+        "Module 5: Vector Space"
+      ]
+    },
+    {
+      "code": "BT21",
+      "name": "Engineering Physics",
+      "credits": 4,
+      "endSemMarks": 70,
+      "midSemMarks": 20,
+      "modules": [
+        "Module I: Electrodynamics & Semiconductors",
+        "Module II: Quantum Mechanics",
+        "Module III: Optics",
+        "Module IV: Nuclear Physics & Nano Tech",
+        "Module V: Laser & Fiber Optics"
+      ]
+    },
+    {
+      "code": "BT23",
+      "name": "Computer Programming",
+      "credits": 4,
+      "endSemMarks": 70,
+      "midSemMarks": 20,
+      "modules": [
+        "Module I: Computer Hardware",
+        "Module II: Algorithm, Flowchart & C Basics",
+        "Module III: Operators, Control & Arrays",
+        "Module IV: Functions, Strings & Structures",
+        "Module V: Pointers & Dynamic Memory"
+      ]
+    },
+    {
+      "code": "BT24",
+      "name": "Basic Mechanical Engg.",
+      "credits": 4,
+      "endSemMarks": 70,
+      "midSemMarks": 20,
+      "modules": [
+        "Module-I: Materials",
+        "Module-II: Measurement",
+        "Module-III: Fluids",
+        "Module-IV: Thermodynamics & Boilers",
+        "Module-V: Reciprocating Machines"
+      ]
+    },
+    {
+      "code": "BT25",
+      "name": "Basic Civil Engg.",
+      "credits": 4,
+      "endSemMarks": 70,
+      "midSemMarks": 20,
+      "modules": [
+        "Module-I: Building Materials & Concrete",
+        "Module-II: Surveying & Compass",
+        "Module-III: Leveling & Contours",
+        "Module-IV: Forces, Trusses & Friction",
+        "Module-V: Moment of Inertia, SFD & BMD"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "bt12-m1-01",
+      "subjectCode": "BT12",
+      "unit": "Module 1: Calculus-I",
+      "year": 2024,
+      "marks": "10M",
+      "question": "State and verify Euler's theorem on homogeneous functions for $u = \\ln\\left(\\frac{x^3 + y^3}{x + y}\\right)$.",
+      "hint": "Check the degree of homogeneity $n$ of $f(x,y) = \\frac{x^3+y^3}{x+y}$ first.",
+      "steps": "Let $f(x,y) = \\frac{x^3+y^3}{x+y}$, which is homogeneous of degree $n = 2$. Since $u = \\ln f$, we have $e^u = f$.",
+      "answer": "$$x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} = 2$$"
+    },
+    {
+      "id": "bt12-m4-01",
+      "subjectCode": "BT12",
+      "unit": "Module 4: Matrices",
+      "year": 2023,
+      "marks": "10M",
+      "question": "State the Cayley-Hamilton theorem and explain how it is used to find $A^{-1}$ for a square matrix $A$.",
+      "hint": "Every square matrix satisfies its own characteristic equation $|A - \\lambda I| = 0$.",
+      "steps": "Form the characteristic polynomial $p(\\lambda) = (-1)^n\\lambda^n + c_{n-1}\\lambda^{n-1} + \\dots + c_0 = 0$. Replace $\\lambda$ with $A$, set $p(A) = 0$, and multiply through by $A^{-1}$.",
+      "answer": "$$A^{-1} = -\\frac{1}{c_0}\\left((-1)^n A^{n-1} + c_{n-1}A^{n-2} + \\dots + c_1 I\\right)$$"
+    },
+    {
+      "id": "bt21-m2-01",
+      "subjectCode": "BT21",
+      "unit": "Module II: Quantum Mechanics",
+      "year": 2024,
+      "marks": "7M",
+      "question": "Derive the time-independent Schrödinger wave equation for a particle in a one-dimensional potential box of width $a$.",
+      "hint": "Inside the box $0 < x < a$, potential energy $V(x) = 0$.",
+      "steps": "Start with $-\\frac{\\hbar^2}{2m}\\frac{d^2\\psi}{dx^2} + V(x)\\psi = E\\psi$. Set $V(x)=0$ inside the box and apply boundary conditions $\\psi(0) = \\psi(a) = 0$.",
+      "answer": "$$\\psi_n(x) = \\sqrt{\\frac{2}{a}}\\sin\\left(\\frac{n\\pi x}{a}\\right), \\quad E_n = \\frac{n^2 h^2}{8ma^2} \\quad (n = 1, 2, 3, \\dots)$$"
+    },
+    {
+      "id": "bt23-m5-01",
+      "subjectCode": "BT23",
+      "unit": "Module V: Pointers & Dynamic Memory",
+      "year": 2023,
+      "marks": "7M",
+      "question": "Differentiate between `malloc()` and `calloc()` in C, and explain why `free()` is required.",
+      "hint": "Check initialization behavior and number of arguments passed.",
+      "steps": "`malloc(size)` allocates uninitialized bytes in one block; `calloc(n, size)` allocates `n` blocks and initializes all bits to zero. Both return `void*` on the heap until released with `free()`.",
+      "answer": "`malloc(n * sizeof(int))` leaves garbage values, whereas `calloc(n, sizeof(int))` zero-initializes memory; calling `free(ptr)` prevents heap memory leaks."
+    },
+    {
+      "id": "bt24-m4-01",
+      "subjectCode": "BT24",
+      "unit": "Module-IV: Thermodynamics & Boilers",
+      "year": 2024,
+      "marks": "10M",
+      "question": "State the First and Second Laws of Thermodynamics and distinguish between boiler mountings and accessories.",
+      "hint": "Mountings are essential for safe operation; accessories improve efficiency.",
+      "steps": "First law: $\\Delta Q = \\Delta U + \\Delta W$. Second law: Kelvin-Planck and Clausius statements. Mountings sit directly on the boiler (safety valve, water level gauge); accessories improve heat transfer or draft (economizer, superheater).",
+      "answer": "$$dQ = dU + pdV$$ — Mountings ensure safety; accessories improve steam generation efficiency."
+    },
+    {
+      "id": "bt25-m5-01",
+      "subjectCode": "BT25",
+      "unit": "Module-V: Moment of Inertia, SFD & BMD",
+      "year": 2023,
+      "marks": "10M",
+      "question": "State the parallel axis theorem for area moment of inertia.",
+      "hint": "Relate centroidal moment of inertia $I_{GG}$ to an axis parallel to it at distance $h$.",
+      "steps": "For an area $A$ with centroidal moment of inertia $I_{GG}$, the moment of inertia about a parallel axis at perpendicular distance $h$ adds $Ah^2$.",
+      "answer": "$$I_{AB} = I_{GG} + Ah^2$$"
+    }
+  ]
+}
