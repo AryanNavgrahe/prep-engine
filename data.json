@@ -74,6 +74,231 @@
   "questions": [
 
     {
+      "id": "bt21-mod1-q1",
+      "subjectCode": "BT21",
+      "unit": "Module I: Electrodynamics & Semiconductors",
+      "year": 2024,
+      "marks": "6M",
+      "question": "State and prove Gauss's divergence theorem.",
+      "hint": "Relate the volume integral of $\\nabla \\cdot \\vec{A}$ over a closed region $V$ to the surface flux $\\iint_S \\vec{A} \\cdot d\\vec{S}$.",
+      "steps": "Divide volume $V$ into infinitesimal cuboids; flux cancels across all shared internal faces, leaving only outward flux across the outer boundary surface $S$.",
+      "answer": "$$\\iiint_V (\\nabla \\cdot \\vec{A})\\,dV = \\oiint_S \\vec{A} \\cdot d\\vec{S}$$"
+    },
+    {
+      "id": "bt21-mod1-q2",
+      "subjectCode": "BT21",
+      "unit": "Module I: Electrodynamics & Semiconductors",
+      "year": 2025,
+      "marks": "4M",
+      "question": "Define a solenoidal vector field and find the constant $C$ for which $\\vec{A} = (x + 3y)\\hat{a}_x + (y - 2z)\\hat{a}_y + (x + Cz)\\hat{a}_z$ is solenoidal.",
+      "hint": "A vector field $\\vec{A}$ is solenoidal when its divergence $\\nabla \\cdot \\vec{A} = 0$.",
+      "steps": "Compute $\\nabla \\cdot \\vec{A} = \\frac{\\partial}{\\partial x}(x+3y) + \\frac{\\partial}{\\partial y}(y-2z) + \\frac{\\partial}{\\partial z}(x+Cz) = 1 + 1 + C = 0$.",
+      "answer": "$$2 + C = 0 \\implies C = -2$$"
+    },
+    {
+      "id": "bt21-mod1-q3",
+      "subjectCode": "BT21",
+      "unit": "Module I: Electrodynamics & Semiconductors",
+      "year": 2023,
+      "marks": "7M",
+      "question": "Define electric field $\\vec{E}$, displacement vector $\\vec{D}$, and polarization $\\vec{P}$, and establish the relation between them.",
+      "hint": "Consider a parallel-plate capacitor with and without a dielectric slab.",
+      "steps": "Free charge density $\\sigma = D$ creates field $E_0 = \\frac{D}{\\varepsilon_0}$, while bound surface charge $\\sigma_b = P$ opposes it so $E = \\frac{D - P}{\\varepsilon_0}$.",
+      "answer": "$$\\vec{D} = \\varepsilon_0 \\vec{E} + \\vec{P}$$"
+    },
+    {
+      "id": "bt21-mod1-q4",
+      "subjectCode": "BT21",
+      "unit": "Module I: Electrodynamics & Semiconductors",
+      "year": 2024,
+      "marks": "7M",
+      "question": "Define the Fermi level of a semiconductor and prove that in an intrinsic semiconductor it lies at the centre of the forbidden energy gap.",
+      "hint": "Equate electron concentration $n$ in the conduction band to hole concentration $p$ in the valence band using Fermi-Dirac statistics.",
+      "steps": "Set $n = N_c e^{-(E_c - E_F)/kT}$ equal to $p = N_v e^{-(E_F - E_v)/kT}$ and take natural logs on both sides.",
+      "answer": "$$E_F = \\frac{E_c + E_v}{2} + \\frac{kT}{2}\\ln\\left(\\frac{N_v}{N_c}\\right) \\approx \\frac{E_c + E_v}{2}$$"
+    },
+
+    {
+      "id": "bt21-mod2-q1",
+      "subjectCode": "BT21",
+      "unit": "Module II: Quantum Mechanics",
+      "year": 2025,
+      "marks": "4M",
+      "question": "Define de Broglie wavelength and calculate the de Broglie wavelength of an electron accelerated from rest through a potential difference of $100\\text{ V}$.",
+      "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2meV}} \\approx \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$.",
+      "steps": "Substitute $V = 100\\text{ V}$ into $\\lambda = \\frac{12.27}{\\sqrt{100}}\\text{ \\AA}$.",
+      "answer": "$$\\lambda = 1.227\\text{ \\AA} = 1.227 \\times 10^{-10}\\text{ m}$$"
+    },
+    {
+      "id": "bt21-mod2-q2",
+      "subjectCode": "BT21",
+      "unit": "Module II: Quantum Mechanics",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Define phase velocity $v_p$ and group velocity $v_g$, and establish the relation $v_g = v_p - \\lambda\\frac{dv_p}{d\\lambda}$.",
+      "hint": "Start from $v_g = \\frac{d\\omega}{dk}$, substitute $\\omega = k v_p$ and $k = \\frac{2\\pi}{\\lambda}$.",
+      "steps": "Differentiate $\\omega = k v_p$ to get $v_g = v_p + k\\frac{dv_p}{dk}$, then use $dk = -\\frac{2\\pi}{\\lambda^2}\\,d\\lambda$ so $k\\frac{dv_p}{dk} = -\\lambda\\frac{dv_p}{d\\lambda}$.",
+      "answer": "$$v_g = v_p - \\lambda\\frac{dv_p}{d\\lambda}$$"
+    },
+    {
+      "id": "bt21-mod2-q3",
+      "subjectCode": "BT21",
+      "unit": "Module II: Quantum Mechanics",
+      "year": 2025,
+      "marks": "10M",
+      "question": "What is the Compton effect? Derive the expression for Compton shift $\\Delta\\lambda = \\frac{h}{m_0 c}(1 - \\cos\\theta)$.",
+      "hint": "Apply conservation of relativistic energy and momentum to an elastic collision between an X-ray photon and a stationary free electron.",
+      "steps": "Write $h\\nu + m_0 c^2 = h\\nu' + mc^2$ and resolve momentum along and perpendicular to the incident photon direction, then eliminate the recoil angle $\\phi$.",
+      "answer": "$$\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_0 c}(1 - \\cos\\theta)$$"
+    },
+    {
+      "id": "bt21-mod2-q4",
+      "subjectCode": "BT21",
+      "unit": "Module II: Quantum Mechanics",
+      "year": 2026,
+      "marks": "10M",
+      "question": "Describe the Davisson-Germer experiment and explain how it confirms the existence of matter waves.",
+      "hint": "Compare the experimental Bragg diffraction peak at $54\\text{ V}$ and $\\phi = 50^\\circ$ with the theoretical de Broglie wavelength.",
+      "steps": "Using Bragg's law $2d\\sin\\theta = n\\lambda$ for nickel ($d = 0.91\\text{ \\AA}, \\theta = 65^\\circ$) gives $\\lambda = 1.65\\text{ \\AA}$, matching $\\lambda = \\frac{12.27}{\\sqrt{54}} = 1.67\\text{ \\AA}$.",
+      "answer": "Close agreement ($1.65\\text{ \\AA}$ vs $1.67\\text{ \\AA}$) directly verifies de Broglie's wave hypothesis for electrons."
+    },
+
+    {
+      "id": "bt21-mod3-q1",
+      "subjectCode": "BT21",
+      "unit": "Module III: Optics",
+      "year": 2026,
+      "marks": "7M",
+      "question": "In a Newton's rings experiment, the diameters of the $n^{\\text{th}}$ and $(n+14)^{\\text{th}}$ dark rings are $4.2\\text{ mm}$ and $7.0\\text{ mm}$ respectively, and the radius of curvature of the lens is $1\\text{ m}$. Calculate the wavelength of light.",
+      "hint": "Use $\\lambda = \\frac{D_{n+p}^2 - D_n^2}{4pR}$ with $p = 14$.",
+      "steps": "Substitute $D_{n+14} = 0.70\\text{ cm}$, $D_n = 0.42\\text{ cm}$, $p = 14$, and $R = 100\\text{ cm}$ into $\\lambda = \\frac{0.70^2 - 0.42^2}{4 \\times 14 \\times 100}$.",
+      "answer": "$$\\lambda = \\frac{0.49 - 0.1764}{5600} = 5.6 \\times 10^{-5}\\text{ cm} = 5600\\text{ \\AA}$$"
+    },
+    {
+      "id": "bt21-mod3-q2",
+      "subjectCode": "BT21",
+      "unit": "Module III: Optics",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Describe Michelson's interferometer and explain the formation of circular and straight fringes.",
+      "hint": "Explain the beam splitter, compensating plate, and how air-film thickness and inclination govern fringe shape.",
+      "steps": "Path difference is $2d\\cos\\theta$. Parallel mirrors ($M_1, M_2'$) produce concentric circular fringes of equal inclination; tilting a mirror creates a wedge-shaped air film yielding straight localized fringes.",
+      "answer": "Path difference $2d\\cos\\theta = n\\lambda$ produces circular fringes when mirrors are parallel and straight fringes when slightly inclined."
+    },
+    {
+      "id": "bt21-mod3-q3",
+      "subjectCode": "BT21",
+      "unit": "Module III: Optics",
+      "year": 2024,
+      "marks": "7M",
+      "question": "Derive the intensity distribution for Fraunhofer diffraction at a single slit and find the positions of minima and secondary maxima.",
+      "hint": "Sum wavelets across slit width $e$ with phase difference $\\alpha = \\frac{\\pi e\\sin\\theta}{\\lambda}$.",
+      "steps": "Resultant amplitude is $R = R_0\\frac{\\sin\\alpha}{\\alpha}$, so intensity $I = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2$. Minima occur when $\\sin\\alpha = 0$ ($\\alpha = \\pm m\\pi, m \\neq 0$).",
+      "answer": "$$I = I_0\\left(\\frac{\\sin\\alpha}{\\alpha}\\right)^2, \\quad e\\sin\\theta = \\pm m\\lambda \\text{ (minima)}$$"
+    },
+    {
+      "id": "bt21-mod3-q4",
+      "subjectCode": "BT21",
+      "unit": "Module III: Optics",
+      "year": 2026,
+      "marks": "7M",
+      "question": "What is a Nicol prism? Describe its construction and explain how it acts as both a polarizer and an analyzer.",
+      "hint": "A calcite crystal cut at $68^\\circ$ and cemented with Canada balsam ($\\mu = 1.55$) removes the O-ray via total internal reflection.",
+      "steps": "Since $\\mu_o = 1.658 > 1.55 > \\mu_e = 1.486$, the ordinary ray undergoes total internal reflection at the Canada balsam layer while the plane-polarized extraordinary ray passes through.",
+      "answer": "Transmits only the plane-polarized E-ray; rotating a second Nicol prism analyzes polarization by extinguishing light when crossed."
+    },
+
+    {
+      "id": "bt21-mod4-q1",
+      "subjectCode": "BT21",
+      "unit": "Module IV: Nuclear Physics & Nano Tech",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Discuss the Geiger-Müller (GM) counter with its experimental setup, working principle, plateau region, and applications.",
+      "hint": "Describe the central anode wire, coaxial cathode cylinder filled with argon + quenching gas, and Townsend avalanche.",
+      "steps": "Ionizing radiation creates primary ion pairs; high radial electric field triggers an electron avalanche producing a measurable voltage pulse independent of initial particle energy.",
+      "answer": "Operates in the Geiger plateau region where count rate remains nearly constant over a $100\\text{–}200\\text{ V}$ range."
+    },
+    {
+      "id": "bt21-mod4-q2",
+      "subjectCode": "BT21",
+      "unit": "Module IV: Nuclear Physics & Nano Tech",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Discuss the construction, working, maximum kinetic energy formula, and limitations of a Cyclotron.",
+      "hint": "Balance magnetic Lorentz force $qvB = \\frac{mv^2}{r}$ and match oscillator frequency to cyclotron frequency.",
+      "steps": "Cyclotron frequency $f = \\frac{qB}{2\\pi m}$ accelerates ions across the gap between two D-shaped hollow electrodes up to maximum radius $R$.",
+      "answer": "$$E_{\\max} = \\frac{q^2 B^2 R^2}{2m}$$; limited by relativistic mass increase at high speeds and cannot accelerate neutral particles or electrons."
+    },
+    {
+      "id": "bt21-mod4-q3",
+      "subjectCode": "BT21",
+      "unit": "Module IV: Nuclear Physics & Nano Tech",
+      "year": 2026,
+      "marks": "7M",
+      "question": "Describe the construction and action of a Betatron and derive the Betatron flux condition.",
+      "hint": "Equate the rate of change of magnetic flux inside the orbit to the centripetal force needed to keep orbit radius $R$ constant.",
+      "steps": "From $p = eBR$ and induced electric field $E = \\frac{1}{2\\pi R}\\frac{d\\Phi}{dt}$, equate $\\frac{dp}{dt} = eE$ to integrate $\\Phi = 2\\pi R^2 B$.",
+      "answer": "$$\\Phi = 2\\pi R^2 B \\quad (\\text{average flux density } \\bar{B} = 2B_{\\text{orbit}})$$"
+    },
+    {
+      "id": "bt21-mod4-q4",
+      "subjectCode": "BT21",
+      "unit": "Module IV: Nuclear Physics & Nano Tech",
+      "year": 2026,
+      "marks": "7M",
+      "question": "What are nanoparticles? Classify nanomaterials on the basis of their dimensions and list key applications.",
+      "hint": "Materials with at least one dimension in the $1\\text{–}100\\text{ nm}$ range exhibit quantum confinement and high surface-to-volume ratio.",
+      "steps": "Classify into 0D (quantum dots, nanoparticles), 1D (nanowires, carbon nanotubes), 2D (graphene, nanofilms), and 3D bulk nanostructured materials.",
+      "answer": "0D, 1D, 2D, and 3D nanomaterials; used in targeted drug delivery, nano-electronics, catalysis, and high-strength composites."
+    },
+
+    {
+      "id": "bt21-mod5-q1",
+      "subjectCode": "BT21",
+      "unit": "Module V: Laser & Fiber Optics",
+      "year": 2024,
+      "marks": "7M",
+      "question": "Derive the relation between Einstein's $A$ and $B$ coefficients for spontaneous emission, stimulated emission, and stimulated absorption.",
+      "hint": "Equate upward and downward transition rates in thermal equilibrium and compare with Planck's radiation law.",
+      "steps": "At equilibrium, $N_1 B_{12} u(\\nu) = N_2 A_{21} + N_2 B_{21} u(\\nu)$. Using $\\frac{N_1}{N_2} = e^{h\\nu/kT}$ and Planck's formula gives $B_{12} = B_{21}$ and the ratio $\\frac{A_{21}}{B_{21}}$.",
+      "answer": "$$B_{12} = B_{21}, \\quad \\frac{A_{21}}{B_{21}} = \\frac{8\\pi h\\nu^3}{c^3}$$"
+    },
+    {
+      "id": "bt21-mod5-q2",
+      "subjectCode": "BT21",
+      "unit": "Module V: Laser & Fiber Optics",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Explain the construction, working, and energy level diagram of a He-Ne laser, highlighting the role of Helium atoms.",
+      "hint": "He-Ne is a 4-level continuous-wave gas laser operating at $632.8\\text{ nm}$ with a $10:1$ He-Ne gas mixture.",
+      "steps": "Electric discharge excites He atoms to metastable states $F_2, F_3$; resonant collisions transfer energy to Ne atoms ($E_4, E_6$), creating population inversion.",
+      "answer": "Stimulated transition from $E_6$ to $E_3$ in Neon emits red laser light of wavelength **$6328\\text{ \\AA}$ ($632.8\\text{ nm}$)**."
+    },
+    {
+      "id": "bt21-mod5-q3",
+      "subjectCode": "BT21",
+      "unit": "Module V: Laser & Fiber Optics",
+      "year": 2025,
+      "marks": "10M",
+      "question": "Explain light propagation through a step-index optical fiber and derive expressions for acceptance angle and Numerical Aperture (NA).",
+      "hint": "Apply Snell's law at the air-core interface ($n_0 \\sin\\theta_i = n_1 \\sin\\theta_r$) and set the core-cladding angle to the critical angle $\\sin\\theta_c = \\frac{n_2}{n_1}$.",
+      "steps": "Since $\\theta_r = 90^\\circ - \\theta_c$, $\\sin\\theta_r = \\cos\\theta_c = \\sqrt{1 - \\frac{n_2^2}{n_1^2}}$, giving $n_0 \\sin\\theta_{\\max} = \\sqrt{n_1^2 - n_2^2}$.",
+      "answer": "$$\\text{NA} = n_0\\sin\\theta_{\\max} = \\sqrt{n_1^2 - n_2^2}, \\quad \\theta_{\\max} = \\sin^{-1}\\left(\\frac{\\sqrt{n_1^2 - n_2^2}}{n_0}\\right)$$"
+    },
+    {
+      "id": "bt21-mod5-q4",
+      "subjectCode": "BT21",
+      "unit": "Module V: Laser & Fiber Optics",
+      "year": 2025,
+      "marks": "4M",
+      "question": "An optical fiber has a core refractive index $n_1 = 1.55$, cladding refractive index $n_2 = 1.51$, core diameter $d = 50\\text{ }\\mu\\text{m}$, and operates at $\\lambda = 0.8\\text{ }\\mu\\text{m}$. Calculate its Numerical Aperture, acceptance angle in air, and V-number.",
+      "hint": "Use $\\text{NA} = \\sqrt{n_1^2 - n_2^2}$, $\\theta_a = \\sin^{-1}(\\text{NA})$, and $V = \\frac{\\pi d}{\\lambda}\\text{NA}$.",
+      "steps": "Compute $\\text{NA} = \\sqrt{1.55^2 - 1.51^2} = \\sqrt{0.1224} \\approx 0.3499$, then $\\theta_a = \\sin^{-1}(0.3499) \\approx 20.48^\\circ$, and $V = \\frac{\\pi \\times 50}{0.8} \\times 0.3499$.",
+      "answer": "**$\\text{NA} \\approx 0.35$**, **Acceptance angle $\\approx 20.48^\\circ$**, and **$V \\approx 68.7$**"
+    },
+
+    {
       "id": "bt12-mod1-q1",
       "subjectCode": "BT12",
       "unit": "Module 1: Calculus-I",
